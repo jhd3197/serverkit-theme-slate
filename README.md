@@ -1,5 +1,7 @@
 # Slate — a ServerKit theme
 
+![Slate on the ServerKit dashboard](preview.png)
+
 A calm, professional **dark** theme for the [ServerKit](https://github.com/jhd3197/ServerKit) panel:
 blue-gray surfaces, quiet borders, and a steel-blue accent. The boardroom-friendly dark mode.
 
